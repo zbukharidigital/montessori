@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Mount Pleasant Girls High School crest">
+  <path d="M22 25Q300 0 578 25V330C578 520 440 620 300 682C160 620 22 520 22 330Z" fill="#ffffff"/>
+  <path d="M42 45Q300 22 558 45V335C558 510 430 600 300 658C170 600 42 510 42 335Z" fill="none" stroke="#172a4e" stroke-width="9"/>
+  <polygon points="300,52 310.6,82.4 342.8,83.1 317.1,102.6 326.4,133.4 300,115 273.6,133.4 282.9,102.6 257.2,83.1 289.4,82.4" fill="#d6a640"/>
+  <g fill="#172a4e">
+    <path d="M245 170H353V186H342V255H511V275H491V350H511V367H491V450H108V367H88V350H108V275H88V255H258V186H245Z"/>
+    <path d="M145 472Q225 464 295 500V560Q225 525 145 532Z"/>
+    <path d="M305 500Q375 464 455 472V532Q375 525 305 560Z"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="283" y="202" width="34" height="34"/>
+    <rect x="130" y="292" width="36" height="40"/><rect x="185" y="292" width="36" height="40"/><rect x="240" y="292" width="36" height="40"/>
+    <rect x="324" y="292" width="36" height="40"/><rect x="379" y="292" width="36" height="40"/><rect x="434" y="292" width="36" height="40"/>
+    <rect x="130" y="385" width="50" height="40"/><rect x="204" y="385" width="50" height="40"/>
+    <rect x="346" y="385" width="50" height="40"/><rect x="420" y="385" width="50" height="40"/>
+    <rect x="277" y="385" width="46" height="65"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round">
+    <path d="M165 492Q230 488 277 512M165 511Q230 507 277 531M323 512Q370 488 435 492M323 531Q370 507 435 511"/>
+  </g>
+</svg>
