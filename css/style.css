@@ -151,7 +151,7 @@ blockquote footer span { color: #b9c6d6; font-size: .9rem; }
 
 /* Footer */
 .footer { background: var(--navy); color: #cfd8e3; padding-top: 3.5rem; }
-.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; padding-bottom: 2.5rem; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; padding-bottom: 2.5rem; }
 .footer h4 { color: var(--gold); margin-bottom: .8rem; }
 .footer-grid > div > a { display: block; margin-bottom: .4rem; }
 .footer-grid a:hover { color: var(--gold); }
